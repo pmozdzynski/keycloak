@@ -71,6 +71,10 @@ spec:
                secretKeyRef:
                  name: keycloak-secrets
                  key: POSTGRES_PASSWORD
+            - name: KEYCLOAK_ADMIN
+              value: admin
+            - name: KEYCLOAK_ADMIN_PASSWORD
+              value: admin
           ports:
             - name: http
               containerPort: 8080
